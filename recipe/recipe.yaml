@@ -1,5 +1,5 @@
 context:
-  version: "1.14.1"
+  version: "1.15.0"
 
 package:
   name: go-size-analyzer
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/Zxilly/go-size-analyzer/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c33d0ff8c5c5fd37cb30d8d6a963fe07a20f13cfe4bf2cf3832af93f421eee11
+  sha256: 6a1f942df8d6f320cd0ed39467a5a2b1975e18eb55b882ce55f0edeb28b88fa1
   target_directory: src
 
 build:
